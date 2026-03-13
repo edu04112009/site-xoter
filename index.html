@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💀 space xoter 💀</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<canvas id="starfield"></canvas>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="wave-display">30</div>
+
+  <div class="glitch-wrap">
+    <h1 class="hero-title">💀space xoter💀</h1>
+    <p class="hero-sub">▸ PREPARE-SE PARA MORRER ◂</p>
+  </div>
+
+  <svg class="pixel-ship" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <rect x="7" y="0" width="2" height="2" fill="#00ffcc"/>
+    <rect x="6" y="2" width="4" height="2" fill="#00ffcc"/>
+    <rect x="5" y="4" width="6" height="2" fill="#00ffcc"/>
+    <rect x="4" y="6" width="8" height="2" fill="#00ddaa"/>
+    <rect x="3" y="8" width="10" height="2" fill="#00bbaa"/>
+    <rect x="2" y="10" width="12" height="2" fill="#009988"/>
+    <rect x="0" y="12" width="4" height="4" fill="#006655"/>
+    <rect x="12" y="12" width="4" height="4" fill="#006655"/>
+    <rect x="6" y="12" width="4" height="2" fill="#ff2266"/>
+    <rect x="7" y="14" width="2" height="2" fill="#ff4488"/>
+    <rect x="5" y="10" width="2" height="2" fill="#00ffff"/>
+    <rect x="9" y="10" width="2" height="2" fill="#00ffff"/>
+  </svg>
+
+  <div class="badges">
+    <span class="badge cyan">30 WAVES</span>
+    <span class="badge pink">6 BOSSES</span>
+    <span class="badge yellow">11 ARMAS</span>
+    <span class="badge purple">SISTEMA DE CRAFTING</span>
+  </div>
+
+  <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:20px">
+    <a href="file:///C:/Users/aluno/Desktop/xoter/%F0%9F%92%80space%20xoter%F0%9F%92%80.html" class="pixel-btn">▶ JOGAR AGORA</a>
+    <a href="https://www.mediafire.com/file/ihjyn46i7hp49y1/%25F0%259F%2592%2580space_xoter%25F0%259F%2592%2580.html/file" download class="pixel-btn secondary">⬇ BAIXAR</a>
+  </div>
+
+  <div class="px-divider" style="margin-top:60px">
+    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <h2 class="section-title">SOBRE O JOGO</h2>
+
+  <div class="pixel-card">
+    <p class="card-text" id="typed-desc"></p>
+  </div>
+
+  <div class="card-grid">
+    <div class="pixel-card">
+      <span class="card-icon">🚀</span>
+      <p class="card-title">MISSÃO</p>
+      <p class="card-text">Sobreviva a 30 waves de inimigos implacáveis. Cada boss é mais poderoso que o anterior.</p>
+    </div>
+    <div class="pixel-card">
+      <span class="card-icon">⚔️</span>
+      <p class="card-title">ARSENAL</p>
+      <p class="card-text">11 armas disponíveis. Colete peças, faça crafting e domine o campo de batalha.</p>
+    </div>
+    <div class="pixel-card">
+      <span class="card-icon">💀</span>
+      <p class="card-title">BOSSES</p>
+      <p class="card-text">6 bosses únicos com mecânicas especiais. Escudos, teletransporte, minions e mais.</p>
+    </div>
+    <div class="pixel-card">
+      <span class="card-icon">🛒</span>
+      <p class="card-title">MERCADOR</p>
+      <p class="card-text">Após cada boss, um mercador misterioso aparece com upgrades: Quebrado, Funcional ou Lendário.</p>
+    </div>
+  </div>
+
+  <div class="px-divider" style="margin:40px 0">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</div>
+
+  <h2 class="section-title">DIFICULDADE</h2>
+
+  <div class="pixel-card">
+    <div class="stat-row"><span class="stat-label">INIMIGOS</span><div class="stat-bar-wrap"><div class="stat-bar" style="width:90%;animation-delay:0.1s"></div></div></div>
+    <div class="stat-row"><span class="stat-label">BOSSES</span><div class="stat-bar-wrap"><div class="stat-bar" style="width:95%;animation-delay:0.3s;background:linear-gradient(90deg,var(--pink),var(--purple))"></div></div></div>
+    <div class="stat-row"><span class="stat-label">VELOCIDADE</span><div class="stat-bar-wrap"><div class="stat-bar" style="width:75%;animation-delay:0.5s;background:linear-gradient(90deg,var(--yellow),var(--cyan))"></div></div></div>
+    <div class="stat-row"><span class="stat-label">CAOS</span><div class="stat-bar-wrap"><div class="stat-bar" style="width:100%;animation-delay:0.7s;background:linear-gradient(90deg,var(--pink),var(--yellow),var(--cyan))"></div></div></div>
+  </div>
+
+  <div style="text-align:center;margin-top:48px">
+    <a href="file:///C:/Users/aluno/Desktop/xoter/%F0%9F%92%80space%20xoter%F0%9F%92%80.html" class="pixel-btn">▶ JOGAR AGORA</a>
+  </div>
+</section>
+
+<footer>
+  <p>FEITO COM <span>BLOOD</span>  POR <span>JUSTIN</span> — 2025</p>
+  <p style="margin-top:8px;font-size:14px">INSERT COIN TO CONTINUE</p>
+</footer>
+
+<script>
+  // CURSOR
+  const cursor = document.getElementById('cursor');
+  document.addEventListener('mousemove', e => {
+    cursor.style.left = (e.clientX - 8) + 'px';
+    cursor.style.top = (e.clientY - 8) + 'px';
+  });
+
+  // EXPLOSÃO ao clicar
+  document.addEventListener('click', e => {
+    const emojis = ['💥','✨','⭐','💀','🔥','⚡'];
+    for(let i = 0; i < 2; i++){
+      const el = document.createElement('div');
+      el.className = 'explosion';
+      el.textContent = emojis[Math.floor(Math.random()*emojis.length)];
+      el.style.left = (e.clientX - 12 + (Math.random()-0.5)*40) + 'px';
+      el.style.top  = (e.clientY - 12 + (Math.random()-0.5)*40) + 'px';
+      el.style.animationDelay = (Math.random()*0.2) + 's';
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 1000);
+    }
+  });
+
+  // STARFIELD
+  const canvas = document.getElementById('starfield');
+  const ctx = canvas.getContext('2d');
+  let stars = [];
+
+  function resizeCanvas(){
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  for(let i = 0; i < 50; i++){
+    stars.push({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      size: Math.random() < 0.1 ? 3 : Math.random() < 0.3 ? 2 : 1,
+      speed: 0.2 + Math.random() * 0.5,
+      color: Math.random() < 0.3 ? '#ff2266' : Math.random() < 0.5 ? '#cc44ff' : '#00ffcc',
+      blink: Math.random() * Math.PI * 2,
+    });
+  }
+
+  let lastFrame = 0;
+  function animateStars(ts){
+    if(ts - lastFrame < 33){ requestAnimationFrame(animateStars); return; } // ~30fps
+    lastFrame = ts;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    const t = ts * 0.001;
+    for(const s of stars){
+      s.y += s.speed;
+      if(s.y > canvas.height) { s.y = 0; s.x = Math.random() * canvas.width; }
+      const alpha = 0.4 + 0.6 * Math.abs(Math.sin(t + s.blink));
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = s.color;
+      ctx.fillRect(Math.floor(s.x), Math.floor(s.y), s.size, s.size);
+      ctx.globalAlpha = 1;
+    }
+    requestAnimationFrame(animateStars);
+  }
+  animateStars();
+
+  // TYPING EFFECT
+  const desc = "Um jogo de nave espacial com 30 waves, bosses épicos, sistema de crafting e mercador misterioso. Destrua tudo antes que te destruam.";
+  const el = document.getElementById('typed-desc');
+  let i = 0;
+  el.classList.add('typing');
+  function typeChar(){
+    if(i < desc.length){
+      el.textContent += desc[i++];
+      setTimeout(typeChar, 30 + Math.random() * 20);
+    } else {
+      el.classList.remove('typing');
+    }
+  }
+
+  // Inicia typing quando aparecer na tela
+  const observer = new IntersectionObserver(entries => {
+    if(entries[0].isIntersecting){ typeChar(); observer.disconnect(); }
+  });
+  observer.observe(el);
+
+  // PIXEL HOVER no cursor
+  document.querySelectorAll('.pixel-btn').forEach(btn => {
+    btn.addEventListener('mouseenter', () => {
+      cursor.style.background = '#ffee00';
+      cursor.style.boxShadow = '0 0 10px #ffee00, 0 0 20px #ffee00';
+      cursor.style.transform = 'scale(1.5)';
+    });
+    btn.addEventListener('mouseleave', () => {
+      cursor.style.background = 'var(--cyan)';
+      cursor.style.boxShadow = '0 0 10px var(--cyan), 0 0 20px var(--cyan)';
+      cursor.style.transform = 'scale(1)';
+    });
+  });
+</script>
+</body>
+</html>
